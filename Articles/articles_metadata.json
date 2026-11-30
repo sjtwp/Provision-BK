@@ -398,5 +398,15 @@
     "mins": "6 min",
     "image": "Articles/Article_Images/tpt_renewal_2027.jpg",
     "safe_title": "Arizona_TPT_License_Renewal_for_2027_-_Deadlines,_City_Fees_and_How_to_Renew"
+  },
+  {
+    "title": "How to Close the Books in QuickBooks Online - A Year-End Close Checklist for Small Businesses",
+    "summary": "Knowing how to close the books in QuickBooks Online keeps last year's numbers from changing after your tax return is filed. It takes a short checklist, not a big project.",
+    "author": "Matthew Jacob",
+    "date": "November 30, 2026",
+    "parsed_date": "2026-11-30T00:00:00",
+    "mins": "7 min",
+    "image": "Articles/Article_Images/qbo_year_end_close.jpg",
+    "safe_title": "How_to_Close_the_Books_in_QuickBooks_Online_-_A_Year-End_Close_Checklist_for_Small_Businesses"
   }
 ]

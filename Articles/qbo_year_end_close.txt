@@ -1,0 +1,74 @@
+Title: How to Close the Books in QuickBooks Online - A Year-End Close Checklist for Small Businesses
+Author: Matthew Jacob
+Date: November 30, 2026
+ReadTime: 7 min
+Image: qbo_year_end_close.jpg
+SeoTitle: How to Close the Books in QuickBooks Online at Year-End
+MetaDescription: How to close the books in QuickBooks Online at year-end: what to reconcile and review first, how to set a closing date and password, and what happens after.
+
+
+Summary:
+Knowing how to close the books in QuickBooks Online keeps last year's numbers from changing after your tax return is filed. It takes a short checklist, not a big project. Here's what to review and reconcile first, how to set a closing date and password, and what QuickBooks does on its own once the new year starts.
+
+Section:What It Means to Close the Books in QuickBooks Online
+Closing the books in QuickBooks Online means two things. First, you finish the year's bookkeeping: every account is reconciled, every bill and invoice is entered, and the reports match reality. Second, you set a closing date in QuickBooks so transactions dated on or before that date are locked.
+That lock matters more than most owners realize. Once your CPA prepares your tax return from your December 31 numbers, anyone who edits, deletes or back-dates a transaction into that year changes the books your return was based on. A bank rule that re-categorizes an old charge, an app that syncs a late payment, or a well-meaning employee "fixing" something can all do it. The closing date stops that, or at least makes sure nobody does it by accident.
+There's no special year-end button that zeroes out your income and expenses. QuickBooks handles that part automatically (more on that below). Your job is to make sure the numbers are right before you lock them.
+
+Section:Year-End Close Checklist - What to Do Before You Set the Closing Date
+Work through this list after your December bank and credit card statements arrive, usually in early January.
+1.  Reconcile every bank and credit card account through December 31. That includes savings accounts, business credit cards, PayPal or other wallets, and any account you rarely use. If a reconciliation only balances because of an adjustment, find out why before you go further.
+2.  Clear out the bank feed. Every December transaction in the For review tab should be matched or added. Anything left there isn't in your books yet.
+3.  Enter every December bill and invoice, even ones you pay or collect in January, so your accounts payable and receivable are complete.
+4.  Review open invoices on the A/R aging report. Write off invoices you truly won't collect, and look for payments that were recorded as income instead of applied to the invoice.
+5.  Check Undeposited Funds (or Payments to deposit). It should only hold payments you haven't deposited yet. If it has an old balance, read <a href="/Articles/Article_HTMLs/Undeposited_Funds_in_QuickBooks_Online_-_Why_the_Balance_Keeps_Growing_and_How_to_Fix_It">why the Undeposited Funds balance keeps growing and how to fix it</a> before you close.
+6.  Match loan balances to your lender's year-end statement, and split payments between principal and interest. See <a href="/Articles/Article_HTMLs/Loan_Payments,_Credit_Card_Payments_and_Transfers_-_How_to_Record_Them_Correctly_in_QuickBooks">how to record loan payments and transfers correctly in QuickBooks</a>.
+7.  Record equipment, vehicles and other larger purchases as assets if your CPA wants them depreciated rather than expensed. Ask them what threshold they use.
+8.  Tie out payroll. Wages, payroll taxes and liabilities in QuickBooks should match your payroll reports for the year.
+9.  Review owner draws and contributions so personal spending isn't sitting in expense accounts.
+10.  Count inventory if you track it, and adjust QuickBooks to match.
+
+Section:Review Your Reports Before You Lock Anything
+Once the accounts are reconciled, read the reports the way your CPA will.
+1.  Run a Profit and Loss for the full year and compare it to last year. Big swings in a single expense category usually mean something was miscategorized.
+2.  Run a Balance Sheet as of December 31. Look for negative balances, old balances in clearing or suspense accounts, and anything labeled Uncategorized or Ask My Accountant.
+3.  Open the Uncategorized Income, Uncategorized Expense and Uncategorized Asset accounts and recategorize what's in them. These are the most common reason a CPA sends books back with questions.
+4.  Make sure your 1099 vendors are set up correctly and their payments are recorded, since 1099 filing starts right after year-end. Our <a href="/Articles/Article_HTMLs/Getting_Ready_for_1099_Season_-_What_Changed_for_2026_and_How_to_Prepare_Before_January">1099 season prep guide</a> covers what to check.
+If you're not sure what "right" looks like, <a href="/Articles/Article_HTMLs/Not_Sure_Your_Books_Are_Right_-_7_Ways_to_Check_Your_Bookkeeping">7 ways to check your bookkeeping</a> walks through simple tests anyone can run.
+
+Section:How to Set the Closing Date in QuickBooks Online
+Only a primary admin or company admin can do this.
+1.  Go to Settings (the gear icon), then select Account and settings.
+2.  Select the Advanced tab.
+3.  In the Accounting section, select Edit (the pencil icon).
+4.  Turn on the Close the books toggle.
+5.  Enter the closing date, usually December 31 of the year you just finished.
+6.  Choose how strict the lock should be. Allow changes after viewing a warning only shows a pop-up. Allow changes after viewing a warning and entering password requires the closing date password, which is the option we recommend.
+7.  If you chose the password option, enter and confirm a password that is different from your QuickBooks sign-in.
+8.  Select Save, then Done.
+Give the closing date password only to the person who should be allowed to change a closed year, which is usually you, your bookkeeper or your CPA. If you forget it, an admin can set a new one from the same screen.
+
+Section:What Happens After You Close the Books
+On the first day of your new fiscal year, QuickBooks Online automatically moves last year's net income into Retained Earnings on the Balance Sheet. Your income and expense accounts start the new year at zero. You don't need a closing journal entry, and you shouldn't create one, because it would double up what QuickBooks already does.
+If someone does change a transaction in the closed period, QuickBooks keeps a record. Go to Reports, search for Exceptions to Closing Date, and open the report to see what was changed, when, and by whom. It's worth a quick look before you send anything to your CPA and again before you file.
+When a change to a closed year is truly needed, for example your CPA posts adjusting entries after preparing the return, record them, then confirm the year-end totals still match the return. Most of the time it's cleaner to record a correction in the current year and leave the closed year alone, but ask your tax preparer which they prefer.
+
+Section:Common Year-End Close Mistakes
+1.  Closing the books before December statements arrive, then reopening the year to fix what was missed.
+2.  Forcing reconciliations with adjustments instead of finding the difference.
+3.  Leaving balances in Uncategorized accounts and letting the CPA sort them out at their hourly rate.
+4.  Sharing the closing date password with everyone who has a QuickBooks login, which defeats the purpose.
+5.  Never running the Exceptions to Closing Date report, so changes to a filed year go unnoticed.
+6.  Skipping the close entirely. Without a closing date, last year's numbers can drift for months without anyone noticing.
+
+Section:Year-End Help for Arizona Business Owners
+If your accounts aren't reconciled, the bank feed has hundreds of unreviewed transactions, or you'd rather hand your CPA a finished package, our <a href="/year-end-tax-ready-books">year-end and tax-ready books service</a> reconciles every account through December 31, records the year-end entries and sets the closing date for you. You can also browse our <a href="/services">bookkeeping services</a>, see the <a href="/industries">industries we serve</a>, or grab a checklist from our <a href="/free-resources">free bookkeeping templates and checklists</a>. For more how-tos, visit the <a href="/blog">Provision Bookkeeping blog</a>.
+
+Section:Related Reading
+<a href="/Articles/Article_HTMLs/Not_Sure_Your_Books_Are_Right_-_7_Ways_to_Check_Your_Bookkeeping">Not Sure Your Books Are Right - 7 Ways to Check Your Bookkeeping</a>
+<a href="/Articles/Article_HTMLs/Undeposited_Funds_in_QuickBooks_Online_-_Why_the_Balance_Keeps_Growing_and_How_to_Fix_It">Undeposited Funds in QuickBooks Online - Why the Balance Keeps Growing and How to Fix It</a>
+<a href="/Articles/Article_HTMLs/Year-End_Payroll_Checklist_for_Arizona_Employers_-_What_to_Do_Before_W-2s_Are_Due">Year-End Payroll Checklist for Arizona Employers - What to Do Before W-2s Are Due</a>
+<a href="/Articles/Article_HTMLs/Getting_Ready_for_1099_Season_-_What_Changed_for_2026_and_How_to_Prepare_Before_January">Getting Ready for 1099 Season - What Changed for 2026 and How to Prepare Before January</a>
+
+Final: Closing the books in QuickBooks Online is mostly about the work you do before you set the date: reconcile every account, clean out the bank feed and uncategorized accounts, and review the year-end reports. Then set a closing date with a password so the year your tax return is based on can't quietly change.
+Provision Bookkeeping handles the year-end close for small businesses across Arizona as part of our <a href="/year-end-tax-ready-books">year-end and tax-ready books service</a> and <a href="/monthly-bookkeeping">monthly bookkeeping</a>. <a href="/contact-us">Book a quick call</a> and we'll look at where your books stand. This article is general information, not tax advice; confirm your situation with your tax professional.
