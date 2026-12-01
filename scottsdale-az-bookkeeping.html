@@ -214,7 +214,13 @@
       <!-- NAV START -->
       <nav class="nav-menu">
         <a href="/">Home</a>
-        <a href="/about-us">About</a>
+        <div class="nav-item has-dropdown">
+          <a href="/about-us">About</a><button class="dd-toggle" type="button" aria-label="Show About menu" aria-expanded="false">&#9662;</button>
+          <div class="dropdown" id="dd-about">
+          <a href="/about-us">About Us</a>
+          <a href="/quickbooks-certified-proadvisor">Our QuickBooks Credentials</a>
+          </div>
+        </div>
         <div class="nav-item has-dropdown">
           <a href="/services">Services</a><button class="dd-toggle" type="button" aria-label="Show Services menu" aria-expanded="false">&#9662;</button>
           <div class="dropdown" id="dd-services">

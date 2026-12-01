@@ -95,6 +95,10 @@ def build_nav():
         ("/free-resources#templates", "Templates & Calculators", "", False),
         ("/free-resources#forms", "New Hire & Vendor Forms", "", False),
     ]
+    about_items = [
+        ("/about-us", "About Us", "", False),
+        ("/quickbooks-certified-proadvisor", "Our QuickBooks Credentials", "", False),
+    ]
     svc_items = [(f"/{s}", n, "", False) for s, n in SERVICES]
     svc_items.append(("/services", "All services &rarr;", ' class="dd-all"', True))
     ind_items = [(f"/{s}", n, "", False) for s, n in INDUSTRIES]
@@ -111,7 +115,7 @@ def build_nav():
         START,
         '      <nav class="nav-menu">',
         '        <a href="/">Home</a>',
-        '        <a href="/about-us">About</a>',
+        dropdown("About", "/about-us", about_items, "about"),
         dropdown("Services", "/services", svc_items, "services"),
         dropdown("Industries", "/industries", ind_items, "industries"),
         dropdown("Blog", "/blog", blog_items, "blog"),
