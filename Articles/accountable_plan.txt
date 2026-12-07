@@ -1,0 +1,65 @@
+Title: Accountable Plan for S-Corp Owners - How to Reimburse Yourself Tax-Free
+Author: Matthew Jacob
+Date: December 7, 2026
+ReadTime: 7 min
+Image: accountable_plan.jpg
+SeoTitle: Accountable Plan for S-Corp Owners: Reimburse Yourself Tax-Free
+MetaDescription: An accountable plan lets your S-corp reimburse you for home office, mileage and phone costs tax-free. The IRS rules, the deadlines and how to record it.
+
+
+Summary:
+An accountable plan lets your S-corp reimburse you for business costs you paid personally, like your home office, mileage and cell phone, without those payments counting as wages. Set one up before December 31 and you can still catch up this year's reimbursements. Here's how the IRS rules work, what records you need, and how to record reimbursements in QuickBooks Online.
+
+Section:What Is an Accountable Plan?
+An accountable plan is a reimbursement arrangement between a business and its employees that meets three IRS rules. When it does, the business deducts the expenses and the reimbursement isn't taxable to the employee. It doesn't go in box 1 of the W-2, and there's no payroll tax or withholding on it.
+That matters most for S-corp owners. If you own an S-corp and work in it, you're an employee of your own company. Under current federal law, employees generally can't deduct unreimbursed work expenses on their personal return. So if you pay for business costs out of your own pocket and the company never pays you back under an accountable plan, those deductions can be lost.
+Sole proprietors and single-member LLCs that haven't elected S-corp status work differently. They usually deduct business-use costs directly on Schedule C, so this article is mainly for S-corp owners and any business that reimburses employees.
+
+Section:The Three IRS Rules for an Accountable Plan
+IRS Publication 463 says a reimbursement arrangement is accountable only if it meets all three of these rules:
+1.  Business connection. The expense has to be a deductible cost you paid or incurred while working for the business.
+2.  Adequate accounting. You have to give the business the details of each expense, such as the amount, date, place and business purpose, with receipts, within a reasonable period of time.
+3.  Return of excess. If the business advanced you more than you spent, you have to pay back the extra within a reasonable period of time.
+The IRS treats these timeframes as reasonable: you account for an expense within 60 days after you paid it, and you return any excess within 120 days after you paid it. Reimbursements that don't meet all three rules are treated as paid under a nonaccountable plan, which means they're taxed as wages.
+The rules don't require a formal legal document, but you should put the plan in writing anyway. A one-page board resolution or written policy that says what's covered, what documentation is required and the deadlines makes it much easier to show the IRS the plan existed if your return is ever questioned.
+
+Section:What Can an S-Corp Reimburse You For?
+Common reimbursements for S-corp owners include:
+1.  Home office. The business-use share of your home costs, such as rent or mortgage interest, utilities, insurance, HOA dues and repairs, based on the part of your home used regularly and exclusively for the business. Ask your CPA which costs to include and how to calculate the percentage.
+2.  Business mileage. Miles you drive your personal vehicle for business, usually reimbursed at the IRS standard mileage rate for that year, backed by a mileage log.
+3.  Cell phone and internet. The business-use portion of a personal phone or home internet plan.
+4.  Supplies, software and travel you put on a personal card for the business.
+What it can't do is reimburse personal expenses. Commuting from home to a regular office, family vacations and personal subscriptions don't become deductible because they run through a reimbursement. Under Publication 463, reimbursing nondeductible expenses is treated as a nonaccountable plan payment, so it becomes taxable pay.
+
+Section:Accountable Plan vs. Owner Draws or Distributions
+A lot of S-corp owners skip the paperwork and just pay themselves back as a distribution or owner draw. That moves the cash, but it doesn't create a deduction. The expense never hits the company's Profit and Loss, so the company's taxable income stays higher than it should be.
+It's also easy to blur reimbursements with your salary. Your reasonable salary should run through payroll. Reimbursements should be separate, documented, and recorded to the actual expense accounts. If you're still sorting out how you pay yourself, read <a href="/Articles/Article_HTMLs/Owner_Draws_vs._Payroll_-_How_to_Pay_Yourself_From_Your_Small_Business">owner draws vs. payroll</a> and <a href="/Articles/Article_HTMLs/LLC_vs._S-Corp_in_Arizona_-_When_Does_the_Election_Actually_Save_You_Money">LLC vs. S-Corp in Arizona</a>.
+For Arizona owners there's a side benefit. Arizona withholding is figured on the same taxable wages that go in box 1 of the W-2, so a properly handled reimbursement doesn't go through Arizona withholding either.
+
+Section:How to Set Up an Accountable Plan Before Year-End
+1.  Write the policy. List the expense types the business will reimburse, the records required and the 60-day and 120-day deadlines. Have it approved by the corporation and keep it with your company records.
+2.  Gather this year's receipts and logs. Pull together home office costs, a mileage log and phone bills for the year. Our guide on <a href="/Articles/Article_HTMLs/How_Long_to_Keep_Business_Receipts_and_Records_-_And_What_to_Do_About_Lost_Receipts">keeping business receipts and records</a> explains what counts as good documentation.
+3.  Submit an expense report. Even if you're the only owner, prepare a short report with dates, amounts, business purpose and receipts, the same way an employee would.
+4.  Have the company pay you back. Pay the reimbursement from the business bank account to your personal account. Do it before the business closes its books for the year.
+5.  Repeat monthly or quarterly. Reimbursing on a regular schedule keeps you inside the IRS timeframes and keeps the books current. Waiting until the end of the year makes it harder to meet the 60-day rule for older expenses, so talk with your CPA about any expenses that are already past it.
+
+Section:How to Record Reimbursements in QuickBooks Online
+In QuickBooks Online, a reimbursement paid outside of payroll is usually entered from + Create (or + New) as a Check or Expense, with you or the employee as the payee and the payment coming from the business bank account. Split the lines across the expense categories the costs belong in, such as rent and utilities for the home office share, vehicle expenses for mileage, and phone for your cell plan.
+Intuit's help article "Reimburse an employee" also shows how to record the amount you owe first and pay it later using a liability account, and how to set up a reimbursement item if you'd rather add it to a paycheck in QuickBooks Online Payroll. If you go that route, make sure the item is set up as a non-taxable reimbursement and not as regular wages.
+Either way, attach the expense report and receipts to the transaction. Then when you <a href="/Articles/Article_HTMLs/How_to_Close_the_Books_in_QuickBooks_Online_-_A_Year-End_Close_Checklist_for_Small_Businesses">close the books at year-end</a>, the documentation is already where your CPA can find it.
+
+Section:Common Accountable Plan Mistakes
+1.  Reimbursing a round monthly allowance with no receipts or logs. Without adequate accounting, it's taxable wages.
+2.  Paying reimbursements as distributions and never recording the expenses.
+3.  Reimbursing the same expense twice, once from a personal card statement and again because it was also charged to the business card.
+4.  Taking the home office deduction on your personal return instead of having the S-corp reimburse you.
+5.  Including reimbursements in W-2 wages by mistake when payroll is set up wrong.
+
+Section:Related Reading
+<a href="/Articles/Article_HTMLs/Owner_Draws_vs._Payroll_-_How_to_Pay_Yourself_From_Your_Small_Business">Owner Draws vs. Payroll - How to Pay Yourself From Your Small Business</a>
+<a href="/Articles/Article_HTMLs/LLC_vs._S-Corp_in_Arizona_-_When_Does_the_Election_Actually_Save_You_Money">LLC vs. S-Corp in Arizona - When Does the Election Actually Save You Money</a>
+<a href="/Articles/Article_HTMLs/Year-End_Payroll_Checklist_for_Arizona_Employers_-_What_to_Do_Before_W-2s_Are_Due">Year-End Payroll Checklist for Arizona Employers - What to Do Before W-2s Are Due</a>
+<a href="/Articles/Article_HTMLs/How_Long_to_Keep_Business_Receipts_and_Records_-_And_What_to_Do_About_Lost_Receipts">How Long to Keep Business Receipts and Records - And What to Do About Lost Receipts</a>
+
+Final: An accountable plan is one of the simplest ways for an S-corp owner to get deductions they're already entitled to. Write a short policy, document your home office, mileage and phone costs, and have the company reimburse you before year-end, recorded to the right expense accounts.
+Provision Bookkeeping sets up reimbursements correctly in QuickBooks Online and keeps them separate from payroll and owner draws as part of our <a href="/monthly-bookkeeping">monthly bookkeeping</a> and <a href="/payroll-services">payroll services</a>. See all of our <a href="/services">bookkeeping services</a>, the <a href="/industries">industries we serve</a>, our <a href="/free-resources">free bookkeeping templates and checklists</a>, or more articles on <a href="/blog">our blog</a>. <a href="/contact-us">Book a quick call</a> or visit our <a href="/">home page</a> to get started. This article is general information, not tax advice; confirm your situation with your tax professional.
