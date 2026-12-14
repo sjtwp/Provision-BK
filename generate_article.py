@@ -216,17 +216,19 @@ def generate_article_html(txt_file):
     <meta property="og:image" content="https://provisionbk.com/Articles/Article_Images/{image.replace(" ", "%20")}">
     <meta name="twitter:card" content="summary_large_image">
     <title>{page_title}</title>
-    <link rel="stylesheet" href="../../Styles/Header.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/Opening Picture.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/How_We_Differ.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/Welcome.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/How_It_Works.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/contact-us.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/Footer.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/About_Us.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/Blog.css?v=202611242223">
-    <link rel="stylesheet" href="../../Styles/Articles.css?v=202611242223">
+    <link rel="stylesheet" href="../../Styles/Header.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/Opening Picture.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/How_We_Differ.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/Welcome.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/How_It_Works.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/contact-us.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/Footer.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/About_Us.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/Blog.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/Articles.css?v=202612140956">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
     <link href="https://fonts.g
 oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
@@ -239,7 +241,7 @@ oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&displ
       gtag('js', new Date());
       gtag('config', 'G-V4S9TY013M');
     </script>
-    <script src="/JS/Lead_Tracking.js?v=20261214" defer></script>
+    <script src="/JS/Lead_Tracking.js?v=202612140956" defer></script>
 
 
 
@@ -272,7 +274,7 @@ oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&displ
     <header>
         <div class="header-container">
             <a href="/index" class="logo">
-                <img src="/Provision Bookkeeping Logo.ico.png" alt="Provision Bookkeeping LLC Logo">
+                <img width="40" height="40" src="/Images/logo-120.webp" alt="Provision Bookkeeping LLC Logo">
                 <span>PROVISION BOOKKEEPING</span>
             </a>
             <!-- NAV START -->
@@ -321,18 +323,18 @@ oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&displ
     </main>
     <footer role="contentinfo">
         <div class="footer-content">
-            <img src="/Provision Bookkeeping Logo.ico.png" alt="Provision Bookkeeping LLC Gilbert AZ" style="height: 20px;">
+            <img width="20" height="20" src="/Images/logo-120.webp" alt="Provision Bookkeeping LLC Gilbert AZ" style="height: 20px;">
             &copy; 2026 Provision Bookkeeping LLC
             <a href="https://www.google.com/maps/search/?api=1&query=865+East+Baseline+Rd+%231091,+Gilbert,+AZ+85233" target="_blank" rel="noopener noreferrer">
                 865 East Baseline Rd #1091, Gilbert, AZ 85233
             </a><br>
             <a href="tel:+16027673829">602-767-3829</a> | <a href="mailto:contact@provisionbk.com">contact@provisionbk.com</a><br>
             <div class="footer_icons">
-                <a href="https://g.co/kgs/SA8hz3A" aria-label="Google"><img src="/Images/google_logo.png" alt="Google"></a>
-                <a href="https://www.yelp.com/biz/provision-bookkeeping-mesa?uid=546ch3YcGUOeta71sLnMVg&utm_campaign=www_business_share_popup&utm_medium=copy_link&utm_source=(direct)" aria-label="Yelp"><img src="/Images/yelp_logo.png" alt="Yelp"></a>
-                <a href="https://linkedin.com/company/provisionbookkeeping" aria-label="LinkedIn"><img src="/Images/linkedin_logo.png" alt="LinkedIn"></a>
-                <a href="https://www.facebook.com/profile.php?id=61563494094507" aria-label="Facebook"><img src="/Images/facebook_logo.png" alt="Facebook"></a>
-                <a href="https://www.instagram.com/provision_bookkeeping/?igsh=MXhvcnBrdTI3OGF5cA%3D%3D&utm_source=qr" aria-label="Instagram"><img src="/Images/instagram_logo.png" alt="Instagram"></a>
+                <a href="https://g.co/kgs/SA8hz3A" aria-label="Google"><img width="32" height="32" src="/Images/google_logo_80.webp" alt="Google"></a>
+                <a href="https://www.yelp.com/biz/provision-bookkeeping-mesa?uid=546ch3YcGUOeta71sLnMVg&utm_campaign=www_business_share_popup&utm_medium=copy_link&utm_source=(direct)" aria-label="Yelp"><img width="32" height="32" src="/Images/yelp_logo_80.webp" alt="Yelp"></a>
+                <a href="https://linkedin.com/company/provisionbookkeeping" aria-label="LinkedIn"><img width="32" height="32" src="/Images/linkedin_logo_80.webp" alt="LinkedIn"></a>
+                <a href="https://www.facebook.com/profile.php?id=61563494094507" aria-label="Facebook"><img width="32" height="32" src="/Images/facebook_logo_80.webp" alt="Facebook"></a>
+                <a href="https://www.instagram.com/provision_bookkeeping/?igsh=MXhvcnBrdTI3OGF5cA%3D%3D&utm_source=qr" aria-label="Instagram"><img width="32" height="32" src="/Images/instagram_logo_80.webp" alt="Instagram"></a>
             </div>
             <nav class="footer-nav">
                 <a href="/index" style="flex: 1; margin: 0 10px; padding: 0px 0px;">Home</a>
@@ -565,7 +567,7 @@ def generate_blog_html(articles, output_dir):
       gtag('js', new Date());
       gtag('config', 'G-V4S9TY013M');
     </script>
-    <script src="/JS/Lead_Tracking.js?v=20261214" defer></script>
+    <script src="/JS/Lead_Tracking.js?v=202612140956" defer></script>
    
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -580,18 +582,18 @@ def generate_blog_html(articles, output_dir):
     <meta property="og:url" content="https://provisionbk.com/{'blog' if page == 1 else 'blog_page_' + str(page)}">
     <meta property="og:image" content="https://provisionbk.com/Provision%20Bookkeeping%20Logo.ico.png">
     <meta name="twitter:card" content="summary">
-    <link rel="stylesheet" href="/Styles/Header.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202611242223">
+    <link rel="stylesheet" href="/Styles/Header.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202612140956">
     <link rel="icon" type="image/x-icon" href="/Provision Bookkeeping.ico">
-    <link rel="stylesheet" href="/Styles/Opening Picture.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/How_We_Differ.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/Welcome.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/How_It_Works.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/contact-us.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/Footer.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/About_Us.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/Blog.css?v=202611242223">
-    <link rel="stylesheet" href="/Styles/Articles.css?v=202611242223">
+    <link rel="stylesheet" href="/Styles/Opening Picture.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/How_We_Differ.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Welcome.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/How_It_Works.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/contact-us.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Footer.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/About_Us.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Blog.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Articles.css?v=202612140956">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -599,7 +601,7 @@ def generate_blog_html(articles, output_dir):
   <header>
     <div class="header-container">
       <a href="/index" class="logo">
-        <img src="/Provision Bookkeeping Logo.ico.png" alt="Provision Bookkeeping LLC Logo">
+        <img width="40" height="40" src="/Images/logo-120.webp" alt="Provision Bookkeeping LLC Logo">
         <span>PROVISION BOOKKEEPING</span>
       </a>
       <!-- NAV START -->
@@ -663,7 +665,7 @@ def generate_blog_html(articles, output_dir):
   </main>
   <footer role="contentinfo">
     <div class="footer-content">
-      <img src="/Provision Bookkeeping Logo.ico.png" alt="Provision Bookkeeping LLC Gilbert AZ" style="height: 20px;">
+      <img width="20" height="20" src="/Images/logo-120.webp" alt="Provision Bookkeeping LLC Gilbert AZ" style="height: 20px;">
       &copy; 2026 Provision Bookkeeping LLC
       <a href="https://www.google.com/maps/search/?api=1&query=865+East+Baseline+Rd+%231091,+Gilbert,+AZ+85233" target="_blank" rel="noopener noreferrer">
         865 East Baseline Rd #1091, Gilbert, AZ 85233
@@ -671,19 +673,19 @@ def generate_blog_html(articles, output_dir):
       <a href="tel:+16027673829">602-767-3829</a> | <a href="mailto:contact@provisionbk.com">contact@provisionbk.com</a><br>
       <div class="footer_icons">
         <a href="https://g.co/kgs/SA8hz3A" aria-label="Google">
-          <img src="/Images/google_logo.png" alt="Google">
+          <img width="32" height="32" src="/Images/google_logo_80.webp" alt="Google">
         </a>
         <a href="https://www.yelp.com/biz/provision-bookkeeping-mesa?uid=546ch3YcGUOeta71sLnMVg&utm_campaign=www_business_share_popup&utm_medium=copy_link&utm_source=(direct)" aria-label="Yelp">
-          <img src="/Images/yelp_logo.png" alt="Yelp">
+          <img width="32" height="32" src="/Images/yelp_logo_80.webp" alt="Yelp">
         </a>
         <a href="https://linkedin.com/company/provisionbookkeeping" aria-label="LinkedIn">
-          <img src="/Images/linkedin_logo.png" alt="LinkedIn">
+          <img width="32" height="32" src="/Images/linkedin_logo_80.webp" alt="LinkedIn">
         </a>
         <a href="https://www.facebook.com/profile.php?id=61563494094507" aria-label="Facebook">
-          <img src="/Images/facebook_logo.png" alt="Facebook">
+          <img width="32" height="32" src="/Images/facebook_logo_80.webp" alt="Facebook">
         </a>
         <a href="https://www.instagram.com/provision_bookkeeping/?igsh=MXhvcnBrdTI3OGF5cA%3D%3D&utm_source=qr" aria-label="Instagram">
-          <img src="/Images/instagram_logo.png" alt="Instagram">
+          <img width="32" height="32" src="/Images/instagram_logo_80.webp" alt="Instagram">
         </a>
       </div>
       <nav class="footer-nav">

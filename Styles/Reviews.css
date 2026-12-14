@@ -128,22 +128,25 @@
 .reviews-dots {
   display: flex;
   justify-content: center;
-  gap: 10px;
-  margin-top: 18px;
+  gap: 0;
+  margin-top: 12px;
 }
 
 .reviews-dots button {
+  /* 24px tap target with a 12px visible dot */
   width: 12px;
   height: 12px;
+  box-sizing: content-box;
+  padding: 6px;
+  background-clip: content-box;
   border-radius: 50%;
   border: none;
-  background: #c9d3dc;
+  background-color: #c9d3dc;
   cursor: pointer;
-  padding: 0;
 }
 
 .reviews-dots button.active {
-  background: #00446f;
+  background-color: #00446f;
 }
 
 .reviews-link {
