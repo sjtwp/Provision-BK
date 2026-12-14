@@ -1,0 +1,70 @@
+Title: How to Create a Budget in QuickBooks Online - Plan 2027 From Your 2026 Numbers
+Author: Matthew Jacob
+Date: December 14, 2026
+ReadTime: 7 min
+Image: qbo_budget_2027.jpg
+SeoTitle: How to Create a Budget in QuickBooks Online for 2027
+MetaDescription: Learn how to create a budget in QuickBooks Online using last year's numbers, then track it monthly with the Budgets vs. Actuals report.
+
+
+Summary:
+You can create a budget in QuickBooks Online in about an hour by starting from this year's actual numbers. December is the right time to do it, so your 2027 plan is ready before January's results come in. Here's how small business owners can build a realistic budget, where to find it in QuickBooks, and how to use the Budgets vs. Actuals report every month.
+
+Section:Why a Budget Matters More Than Another Report
+Most small business owners already get a Profit and Loss every month. The problem is that a Profit and Loss only tells you what happened. It doesn't tell you whether what happened was good. Was $42,000 in revenue in March a strong month or a soft one? Were supply costs of $6,800 normal, or did something creep up?
+A budget gives every number on your Profit and Loss something to be compared against. Once you create a budget in QuickBooks Online, you can see at a glance which accounts are running over, which are under, and where to look first. That turns your monthly reports from a history lesson into a decision tool. If you're still getting comfortable reading the reports themselves, start with <a href="/Articles/Article_HTMLs/I_Get_Financial_Reports_but_Never_Understand_Them_-_How_to_Read_Your_Profit_and_Loss_and_Balance_Sheet">how to read your Profit and Loss and Balance Sheet</a>.
+A budget also helps with the things that keep owners up at night: whether you can afford a new hire, how much cash you'll need in your slow season, and how much to set aside for taxes.
+
+Section:Which QuickBooks Online Plans Include Budgeting
+Budgeting is available in QuickBooks Online Plus and Advanced. If you're on Simple Start or Essentials, you won't see the budgeting feature. You can still build a budget in a spreadsheet and compare it to your Profit and Loss by hand, but you'll lose the built-in Budgets vs. Actuals report.
+You'll also need a user role with access to budgets, such as an admin or a standard user with all-access. Before you start, confirm your fiscal year start date under Settings, then Account and settings, then Advanced. For most small businesses it's January, but if yours is different, your budget periods will follow it.
+
+Section:Get Your Books Ready Before You Budget
+A budget built on messy numbers will be wrong from day one. Before you create a budget in QuickBooks Online, spend a few minutes on cleanup:
+1.  Make sure your bank and credit card accounts are reconciled through at least November.
+2.  Look through your Profit and Loss for anything sitting in Uncategorized Income, Uncategorized Expense or Ask My Accountant, and move it to the right account.
+3.  Merge or clean up duplicate expense accounts in your chart of accounts. QuickBooks budgets by account, so every account you want to budget has to exist in your chart of accounts first.
+4.  Note any one-time items from this year, like a large equipment purchase, a legal settlement or a big one-off customer job. You'll want to adjust for those rather than repeat them.
+If you'd like a full checklist for wrapping up the year, see <a href="/Articles/Article_HTMLs/How_to_Close_the_Books_in_QuickBooks_Online_-_A_Year-End_Close_Checklist_for_Small_Businesses">how to close the books in QuickBooks Online</a>.
+
+Section:How to Create a Budget in QuickBooks Online, Step by Step
+Intuit updates the QuickBooks menus from time to time, so labels may look slightly different in your file. In the current layout:
+1.  Go to Reports, then Financial planning, then Budgets. In older layouts, the same screen is under the gear icon, then Budgeting.
+2.  Select Create budget (or Create new).
+3.  Choose a Profit and loss budget. Balance sheet budgets exist too, but most small businesses get far more value from a Profit and Loss budget.
+4.  Select the fiscal year you're planning, such as 2027.
+5.  Choose Consolidated budget for one company-wide budget, or Subdivided budget to split it by location or class. If you already use classes or locations to track departments, properties or job types, a subdivided budget lets you see each one separately.
+6.  Select Next.
+7.  Turn on Compare reference data and choose this year's actuals as the reference. Then select the accounts you want, open Batch actions, and choose Copy reference data. This fills your 2027 budget with your 2026 numbers as a starting point.
+8.  Adjust the amounts month by month (more on that below), then select Save and close.
+If you'd rather work in a spreadsheet, QuickBooks also lets you import a Profit and Loss budget from its Excel template using Import budget on the same Budgets page. Don't add rows or columns to the template, or the import won't line up with your accounts.
+
+Section:How to Turn Last Year's Numbers Into a Realistic Budget
+Copying last year's actuals is only the starting point. A budget that's just last year repeated won't tell you much. Work through it in this order:
+1.  Revenue first. Start with your monthly revenue from this year, then adjust for what you actually expect: price increases, new customers or contracts, customers you've lost, and seasonality. A landscaping or HVAC company in Arizona, for example, often has very different summer and winter months, so spread revenue the way it really comes in rather than dividing evenly by twelve.
+2.  Cost of goods sold or job costs next. If these run as a percentage of sales, budget them that way. If materials went up 8% this year, assume they'll keep rising.
+3.  Fixed overhead. Rent, insurance, software subscriptions, phone and internet are easy to predict. Check for known increases, like a lease renewal or a new software plan.
+4.  Payroll and owner pay. Include planned raises, new hires and payroll taxes. If you pay yourself through payroll, budget your own salary here.
+5.  One-time items. Remove the unusual items from this year and add any you already know about for next year, like a vehicle purchase or a website rebuild.
+6.  Taxes. A budget is a good place to plan the estimated tax payments you'll make through the year. See <a href="/Articles/Article_HTMLs/How_Much_to_Set_Aside_for_Taxes_-_Estimated_Tax_Payments_for_Arizona_Small_Business_Owners">how much to set aside for taxes</a> for Arizona owners.
+Keep it simple. A budget with 25 accounts you actually review beats a budget with 90 accounts nobody looks at. If a few small expense accounts are noise, budget them as a group and focus your attention on the big lines.
+
+Section:How to Use the Budgets vs. Actuals Report Every Month
+The budget only pays off if you look at it. Once a month, after the books are reconciled:
+1.  Go to Reports, then Financial planning, then Budgets.
+2.  In the Options column next to your budget, open the dropdown and choose Run Budgets vs. Actuals report.
+3.  Set the date range to the month you just closed and, separately, to year-to-date.
+4.  Look at the dollar and percentage differences. Focus on the three or four biggest variances, not every line.
+For each big variance, ask one question: is this a timing difference, a one-time event, or a real trend? A big insurance payment in March that was budgeted evenly across the year is timing. A supply bill that runs 20% over budget three months in a row is a trend worth acting on.
+One caution: your accounting method affects what you see. If your books are on a cash basis, a big customer payment or bill can land in a different month than the work it relates to. Read <a href="/Articles/Article_HTMLs/Cash_vs._Accrual_Accounting_-_Which_Method_Is_Right_for_Your_Small_Business">cash vs. accrual accounting</a> if your variances seem to swing wildly month to month.
+
+Section:Common Budgeting Mistakes to Avoid
+1.  Budgeting revenue evenly across twelve months when your business is seasonal.
+2.  Building the budget on books that haven't been reconciled or categorized correctly.
+3.  Setting the budget once in January and never opening it again.
+4.  Making the budget so detailed that reviewing it feels like a chore.
+5.  Treating the budget as a cash flow forecast. A Profit and Loss budget doesn't show loan principal payments, owner draws or equipment purchases that hit your bank account, so keep an eye on cash separately.
+It's fine to revise your budget mid-year if something big changes, like losing a major customer. QuickBooks lets you duplicate a budget, so you can keep the original and work from a revised copy.
+
+Final: A budget turns your QuickBooks Online reports into something you can act on. Start from this year's actual numbers, adjust for what you know about next year, and review Budgets vs. Actuals every month once the books are closed.
+At Provision Bookkeeping, this monthly review is part of how we work as a light fractional CFO for Arizona business owners, not just data entry. Our <a href="/monthly-bookkeeping">monthly bookkeeping</a> keeps your books reconciled and ready for budget reviews, and we walk you through what the numbers mean. See all of our <a href="/services">bookkeeping services in Arizona</a>, our <a href="/bookkeeping-pricing">bookkeeping pricing</a>, and specialized <a href="/rental-property-bookkeeping">rental property bookkeeping</a>, or browse more articles on <a href="/blog">our blog</a>. <a href="/contact-us">Book a quick call</a> or visit our <a href="/">home page</a> to get started on your 2027 plan.

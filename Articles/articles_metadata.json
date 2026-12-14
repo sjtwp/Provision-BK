@@ -418,5 +418,15 @@
     "mins": "7 min",
     "image": "Articles/Article_Images/accountable_plan.jpg",
     "safe_title": "Accountable_Plan_for_S-Corp_Owners_-_How_to_Reimburse_Yourself_Tax-Free"
+  },
+  {
+    "title": "How to Create a Budget in QuickBooks Online - Plan 2027 From Your 2026 Numbers",
+    "summary": "You can create a budget in QuickBooks Online in about an hour by starting from this year's actual numbers. December is the right time to do it, so your 2027 plan is ready before January's results come in.",
+    "author": "Matthew Jacob",
+    "date": "December 14, 2026",
+    "parsed_date": "2026-12-14T00:00:00",
+    "mins": "7 min",
+    "image": "Articles/Article_Images/qbo_budget_2027.jpg",
+    "safe_title": "How_to_Create_a_Budget_in_QuickBooks_Online_-_Plan_2027_From_Your_2026_Numbers"
   }
 ]

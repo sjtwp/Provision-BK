@@ -24,7 +24,7 @@ def git_date(rel_file, fallback):
 
 # Static pages
 STATIC_PAGES = [
-    "/", "/about-us", "/quickbooks-certified-proadvisor", "/services", "/monthly-bookkeeping", "/catch-up-bookkeeping", "/quickbooks-cleanup", "/quickbooks-online-setup", "/payroll-services", "/financial-statements", "/year-end-tax-ready-books", "/switch-bookkeepers", "/bookkeeping-pricing", "/industries", "/bookkeeping-for-contractors", "/real-estate-agent-bookkeeping", "/rental-property-bookkeeping", "/fix-and-flip-bookkeeping", "/medical-practice-bookkeeping", "/dental-practice-bookkeeping", "/restaurant-bookkeeping", "/ecommerce-bookkeeping", "/professional-services-bookkeeping", "/salon-spa-bookkeeping", "/service-areas", "/contact-us", "/blog", "/blog_page_2", "/blog_page_3", "/blog_page_4", "/blog_page_5", "/blog_page_6", "/blog_page_7", "/free-resources",
+    "/", "/about-us", "/quickbooks-certified-proadvisor", "/services", "/monthly-bookkeeping", "/catch-up-bookkeeping", "/quickbooks-cleanup", "/quickbooks-online-setup", "/payroll-services", "/financial-statements", "/year-end-tax-ready-books", "/switch-bookkeepers", "/bookkeeping-pricing", "/industries", "/bookkeeping-for-contractors", "/real-estate-agent-bookkeeping", "/rental-property-bookkeeping", "/fix-and-flip-bookkeeping", "/medical-practice-bookkeeping", "/dental-practice-bookkeeping", "/restaurant-bookkeeping", "/ecommerce-bookkeeping", "/professional-services-bookkeeping", "/salon-spa-bookkeeping", "/service-areas", "/contact-us", "/blog", "/blog_page_2", "/blog_page_3", "/blog_page_4", "/blog_page_5", "/blog_page_6", "/blog_page_7", "/blog_page_8", "/free-resources",
     "/privacy-policy", "/terms-of-service", "/accessibility", "/sitemap"
 ]
 
