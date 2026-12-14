@@ -8,6 +8,39 @@ from datetime import datetime
 import math
 import html as html_lib
 
+
+def web_image(rel_path, max_width=1000):
+    """Return (src_path, width, height) for a page image.
+
+    Makes a compressed .webp copy next to the original (the .jpg/.png stays for
+    social previews) and reports its size so pages can reserve space for it.
+    Falls back to the original file if Pillow isn't installed.
+    """
+    base, ext = os.path.splitext(rel_path)
+    webp = base + ".webp"
+    try:
+        from PIL import Image
+        if not os.path.exists(webp) or os.path.getmtime(webp) < os.path.getmtime(rel_path):
+            im = Image.open(rel_path)
+            if im.width > max_width:
+                im = im.resize((max_width, round(im.height * max_width / im.width)), Image.LANCZOS)
+            if im.mode not in ("RGB", "RGBA"):
+                im = im.convert("RGB")
+            im.save(webp, "WEBP", quality=75, method=6)
+        w, h = Image.open(webp).size
+        return webp, w, h
+    except Exception:
+        try:
+            from PIL import Image
+            w, h = Image.open(rel_path).size
+            return rel_path, w, h
+        except Exception:
+            return rel_path, None, None
+
+
+def img_size_attrs(w, h):
+    return f' width="{w}" height="{h}"' if w and h else ""
+
 def parse_article_metadata(txt_file):
     """Parse metadata from a single article text file."""
     if not os.path.exists(txt_file):
@@ -179,6 +212,11 @@ def generate_article_html(txt_file):
     safe_title = title.replace(" ", "_").replace(":", "").replace("/", "_")
     output_file = os.path.join(output_folder, f"{safe_title}.html")  # File still needs .html
 
+    # Compressed cover image for the page (the original stays for og:image)
+    cover_src, cover_w, cover_h = web_image(os.path.join("Articles", "Article_Images", image))
+    cover_file = os.path.basename(cover_src)
+    cover_attrs = img_size_attrs(cover_w, cover_h)
+
     # Escaped copies for HTML attributes and JSON-LD (summaries often contain quotes)
     summary = summary.strip()
     # Meta description: MetaDescription field, else the summary cut at a sentence end (max ~160 chars)
@@ -216,17 +254,17 @@ def generate_article_html(txt_file):
     <meta property="og:image" content="https://provisionbk.com/Articles/Article_Images/{image.replace(" ", "%20")}">
     <meta name="twitter:card" content="summary_large_image">
     <title>{page_title}</title>
-    <link rel="stylesheet" href="../../Styles/Header.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/Opening Picture.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/How_We_Differ.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/Welcome.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/How_It_Works.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/contact-us.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/Footer.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/About_Us.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/Blog.css?v=202612140956">
-    <link rel="stylesheet" href="../../Styles/Articles.css?v=202612140956">
+    <link rel="stylesheet" href="../../Styles/Header.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/Opening Picture.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/How_We_Differ.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/Welcome.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/How_It_Works.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/contact-us.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/Footer.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/About_Us.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/Blog.css?v=202612141010">
+    <link rel="stylesheet" href="../../Styles/Articles.css?v=202612141010">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
@@ -241,7 +279,7 @@ oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&displ
       gtag('js', new Date());
       gtag('config', 'G-V4S9TY013M');
     </script>
-    <script src="/JS/Lead_Tracking.js?v=202612140956" defer></script>
+    <script src="/JS/Lead_Tracking.js?v=202612141010" defer></script>
 
 
 
@@ -298,7 +336,7 @@ oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&displ
         </div>
         <article>
             <div class="article-image-summary">
-                <img src="../Article_Images/{image}" alt="{title}" class="article-image">
+                <img src="../Article_Images/{cover_file}"{cover_attrs} alt="{title}" class="article-image" fetchpriority="high">
                 <div class="article-summary">{summary}</div>
             </div>
 """
@@ -524,6 +562,7 @@ def generate_blog_html(articles, output_dir):
         blog_html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
     <script type="application/ld+json">
     {{
       "@context": "https://schema.org",
@@ -567,7 +606,7 @@ def generate_blog_html(articles, output_dir):
       gtag('js', new Date());
       gtag('config', 'G-V4S9TY013M');
     </script>
-    <script src="/JS/Lead_Tracking.js?v=202612140956" defer></script>
+    <script src="/JS/Lead_Tracking.js?v=202612141010" defer></script>
    
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -582,18 +621,20 @@ def generate_blog_html(articles, output_dir):
     <meta property="og:url" content="https://provisionbk.com/{'blog' if page == 1 else 'blog_page_' + str(page)}">
     <meta property="og:image" content="https://provisionbk.com/Provision%20Bookkeeping%20Logo.ico.png">
     <meta name="twitter:card" content="summary">
-    <link rel="stylesheet" href="/Styles/Header.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Header.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/Nav_Dropdown.css?v=202612141010">
     <link rel="icon" type="image/x-icon" href="/Provision Bookkeeping.ico">
-    <link rel="stylesheet" href="/Styles/Opening Picture.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/How_We_Differ.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/Welcome.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/How_It_Works.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/contact-us.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/Footer.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/About_Us.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/Blog.css?v=202612140956">
-    <link rel="stylesheet" href="/Styles/Articles.css?v=202612140956">
+    <link rel="stylesheet" href="/Styles/Opening Picture.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/How_We_Differ.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/Welcome.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/How_It_Works.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/contact-us.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/Footer.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/About_Us.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/Blog.css?v=202612141010">
+    <link rel="stylesheet" href="/Styles/Articles.css?v=202612141010">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;800&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -619,7 +660,9 @@ def generate_blog_html(articles, output_dir):
 """
 
         # Add articles for this page
-        for article in page_articles:
+        for idx, article in enumerate(page_articles):
+            card_src, card_w, card_h = web_image(article['image'])
+            card_attrs = img_size_attrs(card_w, card_h) + (' fetchpriority="high"' if idx == 0 else ' loading="lazy"')
             # Convert date to MM/DD/YYYY for display
             try:
                 display_date = datetime.strptime(article['date'], "%B %d, %Y").strftime("%m/%d/%Y")
@@ -633,12 +676,12 @@ def generate_blog_html(articles, output_dir):
         </a>
         <div class="meta">{display_date}<span class="highlight"></span></div>
         <a href="/Articles/Article_HTMLs/{article['safe_title'].rstrip('.')}">
-          <img src="/{article['image']}" alt="{article['title']}">
+          <img src="/{card_src}"{card_attrs} alt="{article['title']}">
         </a>
         <p>{article['summary']}</p>
         <p>
           <a href="/Articles/Article_HTMLs/{article['safe_title'].rstrip('.')}">
-            Read More
+            Read More<span class="sr-only"> about {article['title']}</span>
           </a>
         </p>
       </div>
