@@ -239,6 +239,7 @@ oogleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&displ
       gtag('js', new Date());
       gtag('config', 'G-V4S9TY013M');
     </script>
+    <script src="/JS/Lead_Tracking.js?v=20261214" defer></script>
 
 
 
@@ -564,6 +565,7 @@ def generate_blog_html(articles, output_dir):
       gtag('js', new Date());
       gtag('config', 'G-V4S9TY013M');
     </script>
+    <script src="/JS/Lead_Tracking.js?v=20261214" defer></script>
    
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
